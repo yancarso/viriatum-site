@@ -10,6 +10,14 @@
       "source": "/tratamentos/:path*",
       "destination": "https://viriatum-quizz-produto.vercel.app/tratamentos/:path*"
     },
+    {
+      "source": "/clientes",
+      "destination": "https://viriatum-area-membros.vercel.app/clientes"
+    },
+    {
+      "source": "/clientes/:path*",
+      "destination": "https://viriatum-area-membros.vercel.app/clientes/:path*"
+    },
     { "source": "/pagina02", "destination": "/legado.html" },
     { "source": "/pagina02/:path*", "destination": "/legado.html" },
     { "source": "/contato", "destination": "/legado.html" },
