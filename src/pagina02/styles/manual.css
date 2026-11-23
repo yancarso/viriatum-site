@@ -1093,3 +1093,61 @@ body:has(.mn-page) { background: #141008; }
   .mn-head__logo { height: 20px; }
   .mn-head__cta { padding: 9px 12px; font-size: 10px; }
 }
+
+/* ---------- Área do cliente no cabeçalho (Yan, 22/11) ---------- */
+.mn-head__portal {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(219, 196, 133, 0.45);
+  color: var(--color-gold);
+  font-size: 0.8125rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color var(--duration-base), border-color var(--duration-base);
+}
+.mn-head__portal:hover { background: rgba(219, 196, 133, 0.1); border-color: rgba(219, 196, 133, 0.7); }
+.mn-head__portal:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+.mn-head__portal-icone { width: 16px; height: 16px; flex-shrink: 0; }
+@media (max-width: 640px) {
+  .mn-head__right { gap: 6px; }
+  .mn-head__portal { width: 44px; height: 44px; padding: 0; justify-content: center; }
+  .mn-head__portal-icone { width: 20px; height: 20px; }
+  .mn-head__portal-texto {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+}
+@media (max-width: 360px) {
+  .mn-head__portal { width: 40px; height: 40px; }
+}
+
+/* Dúvidas: link dentro da resposta */
+.mn-faq__a a { color: var(--mn-green, var(--color-gold)); font-weight: var(--weight-semibold); text-decoration: underline; text-underline-offset: 3px; }
+/* Com o botão da área do cliente, a pílula precisa de folga no celular. */
+@media (max-width: 440px) {
+  .mn-head__pill { gap: 8px; padding-left: 14px; }
+  .mn-head__logo { height: 19px; }
+  .mn-head__portal { width: 40px; height: 40px; }
+}
+@media (max-width: 360px) {
+  .mn-head__pill { padding-left: 12px; }
+  .mn-head__logo { height: 16px; }
+  .mn-head__portal { width: 38px; height: 38px; }
+  .mn-head__cta { padding: 9px 10px; }
+}
+/* Tablet e notebook estreito: o menu do centro volta; a área do cliente fica só no ícone. */
+@media (min-width: 641px) and (max-width: 1280px) {
+  .mn-head__portal { width: 44px; height: 44px; padding: 0; justify-content: center; }
+  .mn-head__portal-icone { width: 20px; height: 20px; }
+  .mn-head__portal-texto {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+}
+/* O menu do centro já vazava entre 1001 e ~1050 px; com o botão novo, some até 1120 px. */
+@media (max-width: 1120px) {
+  .mn-head__center, .mn-head__trust { display: none; }
+}

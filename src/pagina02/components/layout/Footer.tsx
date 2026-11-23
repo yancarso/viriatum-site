@@ -12,6 +12,7 @@ export function Footer() {
             <li><a id="footer-link-tratamentos" href="/tratamentos" className="footer__link">Tratamentos</a></li>
             <li><a id="footer-link-triagem" href={QUIZ_URL} className="footer__link">Triagem</a></li>
             <li><a id="footer-link-faq" href="#duvidas" className="footer__link">FAQ</a></li>
+            <li><a id="footer-link-portal" href="/clientes/entrar?origem=site-rodape" className="footer__link">Área do cliente</a></li>
           </ul>
         </div>
 

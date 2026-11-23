@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { Chevron, WhatsApp } from './icons'
 
@@ -10,10 +10,20 @@ const faqs = [
   { q: 'Quanto tempo leva para ver resultados?', a: 'Varia conforme o caso. Na avaliação inicial, o médico estabelece expectativas realistas com base no seu quadro específico. Não prometemos resultados instantâneos.' },
   { q: 'Preciso de exames para começar?', a: 'Não necessariamente. A consulta orienta os próximos passos, incluindo se exames são indicados para o seu caso e quais são necessários.' },
   { q: 'O tratamento é entregue em casa?', a: 'Sim, quando aplicável, com embalagem discreta e remetente neutro. Sem identificação externa do conteúdo.' },
+  {
+    q: 'Como acompanho meu pedido?',
+    a: (
+      <>
+        Pelo portal do cliente: entre com o e-mail da sua compra (enviamos um link de acesso, sem senha) e acompanhe cada etapa
+        do pedido e da entrega, veja a sua receita quando for emitida e fale com a nossa equipe.{' '}
+        <a id="faq-portal-cliente" href="/clientes/entrar?origem=site-faq">Acessar o portal do cliente</a>
+      </>
+    ),
+  },
   { q: 'Posso cancelar o acompanhamento quando quiser?', a: 'Sim. Você decide com informação e mantém controle total sobre o processo. Não existem contratos de fidelidade.' },
 ]
 
-function Item({ n, q, a }: { n: number; q: string; a: string }) {
+function Item({ n, q, a }: { n: number; q: string; a: ReactNode }) {
   const [open, setOpen] = useState(false)
   return (
     <div className="mn-faq__item">

@@ -57,6 +57,11 @@ export function Obrigado() {
                 institutoviriatum
               </a>
             </div>
+
+            <p className="thanks__note thanks__portal">
+              Já comprou?{' '}
+              <a id="cta-obrigado-portal" href="/clientes/entrar?origem=site-obrigado">Acompanhe seu pedido no portal do cliente</a>
+            </p>
           </div>
         </div>
 

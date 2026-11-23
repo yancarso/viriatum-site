@@ -151,3 +151,7 @@
 
   .thanks__title { font-size: 2.25rem; }
 }
+
+/* Já comprou? Portal do cliente (Yan, 22/11) */
+.thanks__portal { margin-top: 28px; }
+.thanks__portal a { color: var(--color-gold); text-decoration: underline; text-underline-offset: 3px; }

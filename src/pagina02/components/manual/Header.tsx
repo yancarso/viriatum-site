@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { QUIZ_URL } from '../../lib/quiz'
-import { Shield } from './icons'
+import { Pessoa, Shield } from './icons'
 
 // Cabeçalho flutuante em vidro (opção B escolhida).
 
@@ -30,6 +30,19 @@ function Logo() {
   )
 }
 
+// Área do cliente (pedido do Yan, 22/11): secundário, contorno, sem competir com o CTA verde.
+// No celular vira só o ícone (o cabeçalho não tem gaveta), sempre visível ao lado do CTA.
+const PORTAL_URL = '/clientes/entrar?origem=site-menu'
+
+function Portal() {
+  return (
+    <a href={PORTAL_URL} id="nav-portal-cliente" className="mn-head__portal" aria-label="Área do cliente">
+      <Pessoa className="mn-head__portal-icone" />
+      <span className="mn-head__portal-texto">Área do cliente</span>
+    </a>
+  )
+}
+
 function Cta() {
   return (
     <a href={QUIZ_URL} id="nav-cta-quiz" className="mn-head__cta">
@@ -49,6 +62,7 @@ function HeaderB({ scrolled }: { scrolled: boolean }) {
         </nav>
         <div className="mn-head__right">
           <span className="mn-head__trust"><Shield />Sigiloso</span>
+          <Portal />
           <Cta />
         </div>
       </div>
