@@ -18,6 +18,18 @@
       "source": "/clientes/:path*",
       "destination": "https://viriatum-area-membros.vercel.app/clientes/:path*"
     },
+    {
+      "source": "/consulta",
+      "destination": "https://www.escritoriovtm.com/consulta"
+    },
+    {
+      "source": "/consulta/:path*",
+      "destination": "https://www.escritoriovtm.com/consulta/:path*"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://www.escritoriovtm.com/_next/:path*"
+    },
     { "source": "/pagina02", "destination": "/legado.html" },
     { "source": "/pagina02/:path*", "destination": "/legado.html" },
     { "source": "/contato", "destination": "/legado.html" },
