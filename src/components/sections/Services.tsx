@@ -1,27 +1,20 @@
 ﻿import { AnimatedSection, StaggerContainer, StaggerItem } from '../ui/AnimatedSection'
-import { Zap, Heart, FlaskConical, ShieldCheck } from 'lucide-react'
+import { Zap, Heart, ShieldCheck } from 'lucide-react'
 
 const services = [
   {
     title: 'Disfunção Erétil',
-    desc: 'Avaliação criteriosa e tratamento com protocolos baseados em evidências clínicas.',
+    desc: 'Avaliação médica criteriosa e plano de cuidado baseado em evidências clínicas.',
     tag: 'MAIS PROCURADO',
     featured: true,
     icon: Zap,
   },
   {
     title: 'Saúde Sexual',
-    desc: 'Abordagem completa do bem-estar sexual masculino — aspectos físicos, hormonais e psicológicos.',
+    desc: 'Abordagem completa do bem-estar sexual masculino: aspectos físicos, emocionais e de estilo de vida.',
     tag: null,
     featured: false,
     icon: Heart,
-  },
-  {
-    title: 'Reposição Hormonal',
-    desc: 'Protocolos individualizados com monitoramento contínuo e indicação criteriosa.',
-    tag: null,
-    featured: false,
-    icon: FlaskConical,
   },
   {
     title: 'Bem-Estar Geral',
@@ -42,14 +35,14 @@ export function Services() {
         {/* Header: texto + imagem */}
         <AnimatedSection className="services-v2__header">
           <div className="services-v2__header-text">
-            <span className="services-v2__label">— TRATAMENTOS</span>
+            <span className="services-v2__label">— ÁREAS DE ATENDIMENTO</span>
             <h2 className="services-v2__title">
-              Protocolos médicos<br />
+              Avaliação médica<br />
               para cada situação.
             </h2>
             <p className="services-v2__subtitle">
-              Cada caso é avaliado individualmente. Não existe protocolo
-              genérico no Instituto Viriatum.
+              Cada caso é avaliado individualmente. Não existe conduta
+              genérica no Instituto Viriatum.
             </p>
           </div>
 
@@ -82,7 +75,7 @@ export function Services() {
                   <p className="service-v2-card__desc">{s.desc}</p>
                 </div>
                 <a id={`cta-service-${i + 1}-triagem`} href="#triagem" className="service-v2-card__btn">
-                  INICIAR TRIAGEM
+                  AGENDAR CONSULTA
                 </a>
               </div>
             </StaggerItem>

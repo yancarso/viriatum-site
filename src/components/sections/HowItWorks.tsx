@@ -14,7 +14,7 @@ const steps = [
   {
     num: '03',
     title: 'Consulta médica online com discrição',
-    desc: 'Avaliação individual com o médico, protocolo personalizado e acompanhamento contínuo.',
+    desc: 'Avaliação individual com o médico, orientação personalizada e acompanhamento contínuo.',
   },
 ]
 

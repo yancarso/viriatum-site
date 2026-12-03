@@ -1,10 +1,9 @@
 const items = [
   { num: '2.000+',  label: 'Homens atendidos em teleconsulta' },
   { num: '4.9 ★',   label: 'nota média de satisfação' },
-  { num: '24h',     label: 'resposta após triagem' },
-  { num: '100%',    label: 'teleconsulta — sem exposição' },
+  { num: '24h',     label: 'resposta após o seu contato' },
+  { num: '100%',    label: 'teleconsulta, sem exposição' },
   { num: '10 anos', label: 'de experiência em saúde masculina' },
-  { num: '98%',     label: 'de pacientes relatam melhora clínica' },
 ]
 
 // Duplica para criar loop contínuo e seamless

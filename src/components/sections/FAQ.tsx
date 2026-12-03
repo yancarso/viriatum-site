@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'motion/react'
 const faqs = [
   {
     q: 'Como funciona a teleconsulta?',
-    a: 'Você agenda pelo sistema, realiza a consulta por vídeo no horário escolhido e recebe o protocolo digitalmente. Sem deslocamentos, sem filas, sem exposição desnecessária.',
+    a: 'Você agenda pelo sistema, realiza a consulta por vídeo no horário escolhido e recebe a orientação médica por escrito. Sem deslocamentos, sem filas, sem exposição desnecessária.',
   },
   {
     q: 'Meus dados ficam seguros?',
@@ -17,11 +17,11 @@ const faqs = [
   },
   {
     q: 'Preciso de exames para começar?',
-    a: 'Não necessariamente. A triagem inicial orienta sobre os próximos passos, incluindo se exames são indicados para o seu caso e quais são necessários.',
+    a: 'Não necessariamente. A consulta inicial orienta sobre os próximos passos, incluindo se exames são indicados para o seu caso e quais são necessários.',
   },
   {
-    q: 'O tratamento é entregue em casa?',
-    a: 'Sim, quando aplicável, com embalagem discreta e remetente neutro. Sem identificação externa do conteúdo, sem branding visível.',
+    q: 'A consulta garante uma prescrição?',
+    a: 'Não. A indicação de qualquer conduta depende exclusivamente da avaliação do médico sobre o seu caso. O Instituto Viriatum é um serviço de consulta médica e não é uma farmácia.',
   },
   {
     q: 'É possível cancelar o acompanhamento a qualquer momento?',

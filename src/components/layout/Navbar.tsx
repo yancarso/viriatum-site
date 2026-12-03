@@ -67,7 +67,7 @@ export function Navbar({ hideCta = false }: { hideCta?: boolean } = {}) {
       {!hideCta && (
         <div className="navbar__actions">
           <a id="nav-cta-triagem" href="#triagem" className="navbar__btn">
-            INICIAR TRIAGEM
+            AGENDAR CONSULTA
           </a>
         </div>
       )}

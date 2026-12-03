@@ -9,7 +9,7 @@ export function Footer() {
           <ul className="footer__links">
             <li><a id="footer-link-como-funciona" href="#como-funciona" className="footer__link">Como funciona</a></li>
             <li><a id="footer-link-tratamentos" href="/tratamentos" className="footer__link">Tratamentos</a></li>
-            <li><a id="footer-link-triagem" href="#triagem" className="footer__link">Triagem</a></li>
+            <li><a id="footer-link-triagem" href="#triagem" className="footer__link">Agendar consulta</a></li>
             <li><a id="footer-link-faq" href="#faq" className="footer__link">FAQ</a></li>
             <li><a id="footer-link-portal" href="/clientes/entrar?origem=site-rodape" className="footer__link">Área do cliente</a></li>
           </ul>
@@ -48,6 +48,19 @@ export function Footer() {
         </span>
         <span className="footer__copy">CNPJ 66.098.686/0001-03</span>
         <a id="footer-link-privacidade" href="/politica-de-privacidade" className="footer__privacy">Política de Privacidade</a>
+      </div>
+
+      {/* Identificação do serviço médico */}
+      <div className="footer__bottom">
+        <span className="footer__copy">
+          Responsável técnico: Dr. Fábio A. de Andrade, CRM 60877/PR
+        </span>
+        <a id="footer-link-telefone" href="tel:+5511946128600" className="footer__privacy">
+          Telefone e WhatsApp: (11) 94612-8600
+        </a>
+        <span className="footer__copy">
+          A consulta não garante prescrição. Qualquer conduta depende da avaliação médica.
+        </span>
       </div>
 
     </footer>

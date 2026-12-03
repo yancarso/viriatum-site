@@ -3,7 +3,7 @@
 const pains = [
   {
     num: '01',
-    text: 'Você percebeu uma queda no desempenho e não sabe por onde começar — e as buscas online só aumentam a confusão.',
+    text: 'Você percebeu uma queda no desempenho e não sabe por onde começar, e as buscas online só aumentam a confusão.',
   },
   {
     num: '02',
@@ -53,11 +53,10 @@ export function PainPoints() {
               <div className="pain-v2__testimonial-content">
                 <blockquote className="pain-v2__testimonial-quote">
                   "Havia tentado outras abordagens sem resultado consistente. No Instituto Viriatum,
-                  recebi uma avaliação séria, um plano baseado em evidências e acompanhamento real.
-                  Em três meses, minha vida mudou."
+                  recebi uma avaliação séria, um plano baseado em evidências e acompanhamento real."
                 </blockquote>
                 <div className="pain-v2__testimonial-byline">
-                  <cite className="pain-v2__testimonial-author">Marcos R., 42 anos — paciente desde 2023</cite>
+                  <cite className="pain-v2__testimonial-author">Marcos R., 42 anos, paciente desde 2023</cite>
                   <p className="pain-v2__testimonial-consent">
                     Depoimento de paciente que concordou em se identificar.
                   </p>

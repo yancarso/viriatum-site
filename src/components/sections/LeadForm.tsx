@@ -43,7 +43,7 @@ export function LeadForm({ formId = DEFAULT_FORM_ID, redirectTo }: LeadFormProps
           </h2>
 
           <p className="lf__sub">
-            Sem triagem, sem burocracia. Deixe seu contato e um de
+            Simples e discreto. Deixe seu contato e um de
             nossos especialistas vai te chamar para agendar com discrição.
           </p>
 
